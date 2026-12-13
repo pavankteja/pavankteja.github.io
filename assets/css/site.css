@@ -3068,9 +3068,7 @@ section[id] { scroll-margin-top: 90px; }
 
 #home { position: relative; height: 100vh; min-height: 560px; width: 100%; }
 #home .text { margin-top: 140px; text-align: center; z-index: 1; }
-.typed-line { white-space: nowrap; overflow: hidden; }
 
-.bike img { display: block; width: 300px; max-width: 100%; height: auto; }
 .hamburger_wrapper { background: transparent; cursor: pointer; }
 
 /* Mask buttons are links now (they scroll instead of loading a new page) */
@@ -3105,8 +3103,6 @@ section[id] { scroll-margin-top: 90px; }
 .more-about h2 { font-size: 2.5rem; }
 
 .page-section { padding: 90px 0 30px; }
-.section-hero { min-height: 60vh; padding-top: 1rem; }
-.hero-illustration { width: 100%; height: auto; max-height: 70vh; }
 .footer-illustration { width: 100%; height: auto; max-width: 500px; }
 .sub-heading {
   text-align: center;
@@ -3141,28 +3137,6 @@ html[light-mode="dark"] .exp-org { color: #BB86FC; }
 .exp-card ul { padding-left: 1.2rem; margin: 0; }
 .exp-card li { margin-bottom: .35rem; line-height: 1.55; }
 
-/* Project cards: the image is a real <img>, so it loads lazily */
-.card .wrapper { min-height: 21.5rem; }
-.card .wrapper .card-bg {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-.card .title { padding-bottom: 1rem; }
-.card-desc { font-size: .95rem; line-height: 1.45; margin-bottom: .4rem; }
-.card-tech { font-size: .8rem; opacity: .85; margin-bottom: 0; }
-.skill-card.featured .data { transform: translateY(calc(100% - 4.2em)); }
-.skill-card.featured .wrapper:hover .data,
-.skill-card .wrapper:focus-within .data { transform: translateY(0); }
-@media (min-width: 60rem) {
-  .skill-card.featured .data { height: auto; min-height: 76%; }
-}
-@media (max-width: 400px) {
-  .card-desc { font-size: .85rem; }
-}
-
 /* Education timeline */
 .timeline { margin-top: 2rem; }
 
@@ -3180,10 +3154,87 @@ html[light-mode="dark"] .exp-org { color: #BB86FC; }
 @media (max-width: 767px) {
   .section-hero .godown { position: static; padding-top: 0; }
 }
-.skill-card.featured { width: 360px; max-width: 92vw; }
-.skill-card.featured .wrapper { min-height: 25rem; }
 @media (max-width: 767px) {
   .section-hero .godown { padding-left: 15px; }
 }
 /* The old projects page painted <body> light grey, which hid dark mode; let <html> carry the background */
 body { background-color: transparent; }
+
+/*
+==========================================================
+   LAYOUT FIXES (one-page follow-up)
+==========================================================
+*/
+
+/* Navbar: keep it one slim bar; the bike rides along small instead of making the bar 220px tall */
+#navbar { padding-top: .35rem; padding-bottom: .35rem; }
+#navbar .navbar-brand { font-size: 34px; line-height: 1.2; }
+.bike { margin: 0 0 0 .75rem; display: flex; align-items: center; }
+.bike img { display: block; width: auto; height: 52px; }
+@media (max-width: 991.98px) {
+  .bike { display: none; }
+  #navbar .navbar-brand { font-size: 28px; }
+}
+section[id] { scroll-margin-top: 80px; }
+
+/* Typed line: let the changing words wrap instead of being cut off on phones */
+.typed-line { white-space: normal; display: inline-block; max-width: 92vw; }
+@media (max-width: 575.98px) {
+  .typed-line .animated-text { display: block; min-height: 1.3em; }
+}
+
+/* Section intros: a heading and its illustration, not a whole screen of empty space */
+.section-hero { padding-top: 1rem; }
+.hero-illustration { display: block; width: 100%; height: auto; max-height: 380px; margin: 0 auto; }
+@media (max-width: 767px) {
+  .section-hero .godown { display: none; }
+}
+
+/* Project cards: one grid, every card the same size, text always visible (also on touch screens) */
+.proj-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.75rem;
+  max-width: 1140px;
+  margin: 1.5rem auto 2.5rem;
+  padding: 0 1rem;
+}
+@media (max-width: 360px) {
+  .proj-grid { grid-template-columns: 1fr; }
+}
+.proj {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, .12);
+  transition: transform .25s, box-shadow .25s;
+}
+.proj:hover { transform: translateY(-4px); box-shadow: 0 16px 32px rgba(0, 0, 0, .18); }
+.proj.featured { border-top: 4px solid #BB86FC; }
+.proj-img { aspect-ratio: 16 / 9; background: #111; overflow: hidden; }
+.proj-img img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.proj-body { display: flex; flex-direction: column; flex: 1; padding: 1rem 1.15rem 1.1rem; }
+.proj-title { font-size: 1.2rem; font-weight: 600; margin: 0 0 .45rem; color: inherit; }
+.proj-desc { font-size: .9rem; line-height: 1.5; margin: 0 0 .5rem; }
+.proj-tech { font-size: .78rem; opacity: .75; margin: 0 0 .75rem; }
+.proj-links { list-style: none; display: flex; gap: .5rem; margin: auto 0 0; padding: 0; }
+.proj-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  padding: .3rem .75rem;
+  border-radius: 999px;
+  background: #6a00bb;
+  color: #fff;
+  font-size: .85rem;
+  font-weight: 600;
+}
+.proj-link:hover, .proj-link:focus { background: #4e00bb; color: #fff; text-decoration: none; }
+html[light-mode="dark"] .proj { background: #272727; box-shadow: 0 10px 25px rgba(0, 0, 0, .5); }
+html[light-mode="dark"] .proj-title { color: #fff; }
+
+/* Education timeline: keep it inside the page width */
+.timeline { max-width: 1140px; margin: 2rem auto 0; padding: 0 1rem; }
+
