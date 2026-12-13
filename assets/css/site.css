@@ -3238,3 +3238,11 @@ html[light-mode="dark"] .proj-title { color: #fff; }
 /* Education timeline: keep it inside the page width */
 .timeline { max-width: 1140px; margin: 2rem auto 0; padding: 0 1rem; }
 
+
+/* Dark mode: the active or just-clicked nav link stayed black on the dark bar */
+.dark-theme .navbar-nav .nav-link.current-link,
+.dark-theme .navbar-nav .nav-link:hover,
+.dark-theme .navbar-nav .nav-link:focus { color: #fff; }
+
+/* Timeline cards are always light purple, so keep their text dark in both themes */
+.timeline-content, .timeline-content h2, .timeline-content h6 { color: #1b1b1b; }
