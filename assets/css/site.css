@@ -314,61 +314,6 @@ html[light-mode="dark"] {
      inset -2px -5px 5px 0px rgb(130 216 251); */
      background: #1f1d1d;
 }
-/*
--------------------------------------
-    SIDEBAR SVG ANIMATION
---------------------------------------
-*/
-
-.bike {
-    margin-top: 30px;
-    display: block;
-}
-
-#right-wheel,
-#left-wheel {
-    animation: wheel 3s linear infinite;
-    transform-origin: center;
-    transform-box: fill-box;
-}
-
-#man-bike {
-    animation: bikes 1s ease-in-out infinite alternate;
-    transform-origin: bottom;
-}
-
-#hat {
-    animation: hat 1s ease-in-out infinite alternate;
-    transform-origin: center;
-    transform-box: fill-box;
-}
-
-@keyframes wheel {
-    from {
-        transform: rotateZ(0deg);
-    }
-    to {
-        transform: rotateZ(360deg);
-    }
-}
-
-@keyframes bikes {
-    from {
-        transform: rotateX(0deg);
-    }
-    to {
-        transform: rotateX(12deg);
-    }
-}
-
-@keyframes hat {
-    from {
-        transform: translateY(0%) rotateZ(0deg);
-    }
-    to {
-        transform: translateY(10%) rotateZ(20deg);
-    }
-}
 
 
 /*
@@ -3166,13 +3111,10 @@ body { background-color: transparent; }
 ==========================================================
 */
 
-/* Navbar: keep it one slim bar; the bike rides along small instead of making the bar 220px tall */
+/* Navbar: one slim bar (the bike illustration is gone; it made the bar 220px tall and hid section headings) */
 #navbar { padding-top: .35rem; padding-bottom: .35rem; }
 #navbar .navbar-brand { font-size: 34px; line-height: 1.2; }
-.bike { margin: 0 0 0 .75rem; display: flex; align-items: center; }
-.bike img { display: block; width: auto; height: 52px; }
 @media (max-width: 991.98px) {
-  .bike { display: none; }
   #navbar .navbar-brand { font-size: 28px; }
 }
 section[id] { scroll-margin-top: 80px; }
@@ -3246,3 +3188,19 @@ html[light-mode="dark"] .proj-title { color: #fff; }
 
 /* Timeline cards are always light purple, so keep their text dark in both themes */
 .timeline-content, .timeline-content h2, .timeline-content h6 { color: #1b1b1b; }
+
+/* Project text keeps strong contrast in both themes, also while hovered, tapped or selected */
+.proj, .proj:hover, .proj:focus-within { color: #212529; }
+.proj-title { color: #111; }
+html[light-mode="dark"] .proj, html[light-mode="dark"] .proj:hover, html[light-mode="dark"] .proj:focus-within { color: #e4e6eb; }
+.proj ::selection { background: #BB86FC; color: #000; }
+.proj { -webkit-tap-highlight-color: transparent; }
+
+/* Phones: no big empty gaps between the project lists and the next section */
+@media (max-width: 767px) {
+  .proj-grid { margin-bottom: 1.5rem; gap: 1.25rem; }
+  .sub-heading { margin-top: 1.25rem; }
+  #projects.page-section { padding-bottom: 0; }
+  #education.page-section { padding-top: 60px; }
+}
+
