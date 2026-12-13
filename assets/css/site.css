@@ -6,9 +6,11 @@
 }
 
 
-/*CSS variable declaration for light/dark mode*/
+/*CSS variable declaration for light/dark mode.
+  These old blocks are keyed to an attribute the site never sets, so pages that embed the site
+  (which may set data-theme on <html>) can't flip the text colours. The site's own theme is [light-mode].*/
 
-html[data-theme="light"] {
+html[data-old-theme="light"] {
     --bg-mybtn: red;
     --bg-nav: black;
     --bg-nav-img: black;
@@ -36,7 +38,7 @@ html[data-theme="light"] {
     --shadow-col: rgba(0, 0, 0, 0.3);
 }
 
-html[data-theme="dark"] {
+html[data-old-theme="dark"] {
     --bg-mybtn: rgb(230, 109, 129);
     --bg-nav: #6617cb;
     --bg-nav-img: linear-gradient(315deg, #6617cb 0%, #882463 74%);
@@ -929,7 +931,7 @@ form {
 /* ===== from home.css ===== */
 /*Declaration of CSS variables for light/dark theme*/
 
-html[data-theme="light"] {
+html[data-old-theme="light"] {
   --col-icon: black;
   --col-bd-radius:rgb(2, 2, 2);
   --col-box-shadow:#000000 2px 2px 4px, 
@@ -952,7 +954,7 @@ html[data-theme="light"] {
 
 }
 
-html[data-theme="dark"] {
+html[data-old-theme="dark"] {
   --col-icon:white;
   --col-bd-radius:black;
   --col-bd-icon:transparent;
@@ -1604,7 +1606,7 @@ body{
 }
 
 /* ===== from project.css ===== */
-html[data-theme='light'] {
+html[data-old-theme="light"] {
     --bg-col: #fafafa;
     --shadow1: rgba(0, 0, 0, 0.3);
     --shadow2: rgba(0, 0, 0, 0.2);
@@ -1615,7 +1617,7 @@ html[data-theme='light'] {
     --neu-icon: #c3c3c3;
 }
 
-html[data-theme='dark'] {
+html[data-old-theme="dark"] {
     --bg-col: #272727;
     --shadow1: rgba(128, 122, 122, 0.233);
     --shadow2: rgba(231, 216, 216, 0.007);
@@ -3154,7 +3156,6 @@ section[id] { scroll-margin-top: 80px; }
   transition: transform .25s, box-shadow .25s;
 }
 .proj:hover { transform: translateY(-4px); box-shadow: 0 16px 32px rgba(0, 0, 0, .18); }
-.proj.featured { border-top: 4px solid #BB86FC; }
 .proj-img { aspect-ratio: 16 / 9; background: #111; overflow: hidden; }
 .proj-img img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .proj-body { display: flex; flex-direction: column; flex: 1; padding: 1rem 1.15rem 1.1rem; }
