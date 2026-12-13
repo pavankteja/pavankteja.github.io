@@ -1,62 +1,73 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" light-mode="light">
 
 <head>
-    <title>Pavan Sai Teja | Home</title>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <!--For Dark/Light mode Toggle-->
-    <script src="https://code.iconify.design/1/1.0.4/iconify.min.js"></script>
-    <!--Import Google Icon Font-->
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" />
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300&display=swap" rel="stylesheet">
-    <script src='https://kit.fontawesome.com/a076d05399.js'></script>
-    <link rel="stylesheet" href="assets/css/preloader.css">
-    <link rel="stylesheet" href="assets/css/home.css">
-    <link rel="stylesheet" href="assets/css/style.css">
-    <!-- Favicon -->
-    <link id='favicon' rel="shortcut icon" href="assets/images/code_favicon.svg" type="image/x-png">
-    <!-- Font awesome icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css" integrity="sha512-+4zCK9k+qNFUR5X+cKL9EIR+ZOhtIloNl9GIKS57V1MyNsYpYcUrUeQc9vNfzsWfV28IaLL3i96P9sdNyeRssA==" crossorigin="anonymous" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-    <script defer src="./assets/js/dynamicTitle.js"></script>
+    <title>Pavan Sai Teja K | Software Engineer</title>
+    <meta name="description" content="Pavan Sai Teja K, software engineer working on real-time 3D perception, ML systems and full-stack products. Projects: LiDAR Nexus, YatharthRAG and Kickstart.">
+    <meta property="og:title" content="Pavan Sai Teja K | Software Engineer">
+    <meta property="og:description" content="Real-time 3D perception, ML systems and full-stack engineering.">
+    <meta property="og:url" content="https://pavankteja.com/">
+    <meta property="og:image" content="https://pavankteja.com/assets/images/projects/lidar-nexus.webp">
+    <link rel="canonical" href="https://pavankteja.com/">
+    <link id="favicon" rel="icon" href="assets/images/code_favicon.svg" type="image/svg+xml">
+
+    <!-- Apply the saved theme before first paint, so the page never flashes the wrong colours -->
+    <script>
+        try { if (localStorage.getItem("lightMode") === "dark") document.documentElement.setAttribute("light-mode", "dark"); } catch (e) {}
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.0/dist/css/bootstrap.min.css" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;600&display=swap">
+    <link rel="stylesheet" href="assets/css/site.css">
+    <script defer src="assets/js/particles.min.js"></script>
+    <script defer src="assets/js/site.js"></script>
 </head>
 
-
-<body class="no-scroll-preload">
-    <!-- loader -->
-    <div class="loader-container">
-        <div class="atom">
-            <div class="electron"></div>
-            <div class="electron-alpha"></div>
-            <div class="electron-omega"></div>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top" id="navbar">
+        <a class="navbar-brand" href="#home">Pavan Sai Teja K</a>
+        <button class="hamburger_wrapper navbar-toggler" type="button" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span id="js-hamburger" class="hamburger">
+                <span class="first"></span>
+                <span class="second"></span>
+                <span class="third"></span>
+            </span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ml-auto" id="navbar-content">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+                <li class="nav-item"><a class="nav-link" href="#projects">Skills &amp; Projects</a></li>
+                <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                <li class="nav-item"><a class="nav-link" href="resume.pdf" target="_blank" rel="noopener">Resume</a></li>
+                <li class="nav-item">
+                    <input id="toggle_mode_btn" type="checkbox" class="dark_toggler" aria-label="Toggle dark mode">
+                </li>
+                <li class="bike"><img src="assets/images/bike.svg" alt="" width="300" height="185"></li>
+            </ul>
         </div>
-    </div>
+    </nav>
 
-    <!--Dynamic Nav Bar-->
+    <main>
+        <!-- Home -->
+        <section id="home">
+            <div id="particles-js" aria-hidden="true"></div>
+            <div class="text col-sm-6">Hi, I'm <span class="header">Pavan</span>
+                <div class="center">
+                    <div>
+                        <img src="assets/images/professional_pic.jpeg" alt="Pavan Sai Teja K" class="rounded-circle" width="200" height="200" fetchpriority="high">
+                    </div>
+                    <br>
+                    <span class="typed-line">I am into <span class="animated-text" data-words="3D Perception, ML Systems, Real-time Pipelines, Full-stack Engineering"></span></span>
+                    <div>
+                        <div class="social-icons">
 
-    <!--Particles effect-->
-    <div id="home">
-        <section class="center">
-            <div id="particles-js"></div>
-        </section>
-    </div>
-    <div>
-        <!-- Home Section -->
-        <div class="text col-sm-6" style="margin-top: 140px; text-align: center;">Hi, I'm <span class="header">Pavan</span>
-            <div class="center">
-                <div>
-                    <img src="assets/images/professional_pic.jpeg" alt="coder_animated" class="rounded-circle">
-                </div>
-                <br/>
-                <span style=" white-space: nowrap; overflow: hidden;;">I am into <span class="animated-text"
-                    data-words="Web Development, Blockchain Dev, Problem Solving, Mentoring"></span>
-                </span>
-                <div>
-                    <div class="social-icons">
-
-                        <a class="socialicon twitter" href="https://twitter.com/pavankteja" target="_blank" rel="author">
+                        <a class="socialicon twitter" href="https://twitter.com/pavankteja" target="_blank" rel="noopener author">
                             <!-- SVG code for twitter icon -->
                             <svg class="twitter-icon" version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 500 500" enable-background="new 0 0 500 500" xml:space="preserve">
                                 <!-- bird body -->
@@ -112,7 +123,7 @@
                             </svg>
                         </a>
 
-                        <a class="socialicon linkedin" href="https://www.linkedin.com/in/pavan-k-teja/" target="_blank" rel="author">
+                        <a class="socialicon linkedin" href="https://www.linkedin.com/in/pavankteja/" target="_blank" rel="noopener author">
                             <svg class="linkedin-icon" xmlns="http://www.w3.org/2000/svg" width="35" viewBox="0 0 24 24" fill="#0077b5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="feather feather-linkedin">
                                 <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
                                 <rect x="2" y="9" width="4" height="12"></rect>
@@ -120,7 +131,7 @@
                             </svg>
                         </a>
 
-                        <a class="socialicon github" href="https://github.com/pavan-k-teja" target="_blank" rel="author">
+                        <a class="socialicon github" href="https://github.com/pavankteja" target="_blank" rel="noopener author">
                             <!-- SVG code for Github icon -->
                             <svg class="github-icon" width="45px" height="45px" viewBox="0 0 300 300">
                                 <!-- body -->
@@ -134,7 +145,7 @@
                             </svg>
                         </a>
 
-                        <a class="socialicon instagram" href="https://www.instagram.com/zanyology/" target="_blank" rel="author">
+                        <a class="socialicon instagram" href="https://www.instagram.com/zanyology/" target="_blank" rel="noopener author">
                             <!-- svg code for instagram icon -->
                             <svg class="instagram-icon" x="0px" y="0px" viewBox="0 0 202.5 202.5" style="enable-background:new 0 0 202.5 202.5;">
                                 <circle id="littleCircle" class="st0" cx="101" cy="101.5" r="18.9" />
@@ -145,7 +156,7 @@
                             </svg>
                         </a>
 
-                        <a class="socialicon codeforces" href="https://codeforces.com/profile/pavan_up" target="_blank" rel="author">
+                        <a class="socialicon codeforces" href="https://codeforces.com/profile/pavan_up" target="_blank" rel="noopener author">
                             <svg class="codeforces-icon" xmlns="http://www.w3.org/2000/svg" viewBox="5 0 14 19" width="100" height="100">
                                 <g>
                                     <rect class="red" x="15" width="2" height="6.5" rx="0.7" y="0" fill="#AE0F0A" />
@@ -156,46 +167,431 @@
                         </a>
 
                     </div>
+                    </div>
                 </div>
             </div>
-        </div>
-        
-        <h1 class="text-center pt-5 pb-1" > Wanna know more about me? </h1>
-        <div class="d-flex flex-md-row flex-sm-column justify-content-center align-items-sm-center flex-md-wrap">
-            
-            <div class="button-container">
-                <span class="mas"> SKILLS & PROJECTS </span>
-                <button type="button" name="Hover"  onclick="window.location.href='./projects.html'"> SKILLS & PROJECTS </button>
+        </section>
+
+        <section class="more-about">
+            <h2 class="text-center pt-5 pb-1">Wanna know more about me?</h2>
+            <div class="d-flex flex-md-row flex-column justify-content-center align-items-center flex-md-wrap">
+                <div class="button-container"><span class="mas">EXPERIENCE</span><a class="mask-btn" href="#experience">EXPERIENCE</a></div>
+                <div class="button-container"><span class="mas">SKILLS &amp; PROJECTS</span><a class="mask-btn" href="#projects">SKILLS &amp; PROJECTS</a></div>
+                <div class="button-container"><span class="mas">EDUCATION</span><a class="mask-btn" href="#education">EDUCATION</a></div>
+                <div class="button-container"><span class="mas">RESUME</span><a class="mask-btn" href="resume.pdf" target="_blank" rel="noopener">RESUME</a></div>
             </div>
-            
-            <div class="button-container">
-                <span class="mas">EDUCATION</span>
-                <button type="button" name="Hover" onclick="window.location.href='./education.html'"> EDUCATION </button>
+        </section>
+
+        <!-- Experience -->
+        <section id="experience" class="page-section">
+            <div class="container">
+                <h2 class="main-heading section-title text-center">Work <span class="accent">Experience</span></h2>
+                <article class="exp-card">
+                    <header class="exp-head">
+                        <div>
+                            <h3>Consultant</h3>
+                            <p class="exp-org">nCorium, Inc. · Horizon AI Labs · Hyderabad</p>
+                        </div>
+                        <span class="exp-date">July 2026 – Present</span>
+                    </header>
+                    <ul>
+                        <li>Productionised the crowd-flow ML model as a real-time service that learns lane geometry and queue membership from live tracks and rebuilds continuously on streaming data, with regression tests.</li>
+                        <li>Built the airport decision-support platform (Next.js, React, TypeScript, Three.js): live occupancy, wait heatmaps, alerts, queue balancing, staffing and 3D replay. Code splitting cut first-load JS by over 65%.</li>
+                        <li>Shipped the enterprise layer: OIDC SSO, role-based access, a tamper-evident audit trail, versioned config (publish, compare, restore), a design system shared by two products, and CI with error reporting and tracing.</li>
+                    </ul>
+                </article>
+                <article class="exp-card">
+                    <header class="exp-head">
+                        <div>
+                            <h3>Software Engineer, Data Science</h3>
+                            <p class="exp-org">nCorium, Inc. · AsterQuanta · Bangalore</p>
+                        </div>
+                        <span class="exp-date">July 2023 – June 2026</span>
+                    </header>
+                    <ul>
+                        <li>Trained PointNet++ segmentation and PointNet box models in PyTorch on LiDAR point clouds; picked a pretrained PointPillars detector for production on per-frame latency.</li>
+                        <li>Built clustering-based crowd-flow and queue models (TRACLUS, DBSCAN), validated against agent-based simulation with injected noise.</li>
+                        <li>Built a computer-vision pipeline: OpenCV marker calibration to floor-plan coordinates, person detection, DeepSORT tracking, pose estimation and LSTM trajectory prediction.</li>
+                        <li>Engineered a real-time occupancy and throughput engine in C++ and Python, tracking 100+ people at 10 fps, with threshold alerts and statistical correction of counts by region and time of day.</li>
+                        <li>Integrated C++, Python and Java services over RabbitMQ, Redis and Azure Event Hub; parsed binary TCP/WebSocket sensor protocols; added message contract tests and end-to-end tracing.</li>
+                    </ul>
+                </article>
+                <article class="exp-card">
+                    <header class="exp-head">
+                        <div>
+                            <h3>Intern</h3>
+                            <p class="exp-org">nCorium, Inc. · AsterQuanta · Bangalore</p>
+                        </div>
+                        <span class="exp-date">March 2023 – June 2023</span>
+                    </header>
+                    <ul>
+                        <li>Built pedestrian simulations for pipeline test data, and Matplotlib plots to debug LiDAR output.</li>
+                        <li>Built a Flask + React + Plotly dashboard for LiDAR tracks: trajectories, ID tracking, region counts and accuracy checks against reference data.</li>
+                    </ul>
+                </article>
             </div>
-            
-            <div class="button-container">
-                <span class="mas">RESUME</span>
-                <button type="button" name="Hover" onclick="window.open('./resume.pdf')"> RESUME </button>
-                <li class="nav-item"><a class="nav-link" href="./resume.pdf" target="_blank">Resume</a></li>
+        </section>
+
+        <!-- Skills & Projects -->
+        <section id="projects" class="page-section">
+            <div class="container">
+                <div class="row align-items-center section-hero">
+                    <div class="col-md-6 godown">
+                        <img class="hero-illustration" src="assets/images/projects-hero.svg" alt="" loading="lazy" width="550" height="570">
+                    </div>
+                    <div class="col-md-6 d-flex flex-column text-center justify-content-center reveal">
+                        <h2 class="main-heading mb-0 projects_head"><span class="my_projects">My Skills &amp; Projects</span></h2>
+                        <div class="pre-heading skills">
+                            <p class="skill-group"><span class="skill-label">Languages</span><br>
+                                <span class="skill_highlight">Python</span><span class="skill_highlight">C/C++</span><span class="skill_highlight">Java</span><span class="skill_highlight">TypeScript</span><span class="skill_highlight">JavaScript</span><span class="skill_highlight">SQL</span><span class="skill_highlight">HTML/CSS</span>
+                            </p>
+                            <p class="skill-group"><span class="skill-label">AI / ML</span><br>
+                                <span class="skill_highlight">PyTorch</span><span class="skill_highlight">TensorFlow</span><span class="skill_highlight">scikit-learn</span><span class="skill_highlight">OpenCV</span><span class="skill_highlight">Open3D</span><span class="skill_highlight">ONNX Runtime</span><span class="skill_highlight">TensorRT</span><span class="skill_highlight">RAG</span><span class="skill_highlight">LLM Evaluation</span>
+                            </p>
+                            <p class="skill-group"><span class="skill-label">Frameworks &amp; tools</span><br>
+                                <span class="skill_highlight">React</span><span class="skill_highlight">Next.js</span><span class="skill_highlight">NodeJS</span><span class="skill_highlight">FastAPI</span><span class="skill_highlight">Flask</span><span class="skill_highlight">TailwindCSS</span><span class="skill_highlight">RabbitMQ</span><span class="skill_highlight">Redis</span><span class="skill_highlight">Docker</span><span class="skill_highlight">Git</span>
+                            </p>
+                            <p class="skill-group"><span class="skill-label">Databases</span><br>
+                                <span class="skill_highlight">PostgreSQL</span><span class="skill_highlight">MongoDB</span><span class="skill_highlight">MySQL</span><span class="skill_highlight">Chroma</span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
             </div>
 
-        </div>
+            <h3 class="sub-heading">Featured projects</h3>
+            <div class="project-box">
+                <div class="row page-content projectcards">
+                    
+                    <article class="column skill-card card featured">
+                        <div class="wrapper">
+                            <img class="card-bg" src="assets/images/projects/lidar-nexus.webp" alt="LiDAR Nexus console showing tracked objects and their collision risk" loading="lazy" decoding="async" width="800" height="450">
+                            <div class="header"></div>
+                            <div class="data">
+                                <div class="content">
+                                    <div class="title-div">
+                                        <h4 class="title">LiDAR Nexus</h4>
+                                        <p class="card-desc">Real-time 3D LiDAR perception: PointPillars on ONNX Runtime and TensorRT FP16, C++ RANSAC ground removal (~5x faster), 3D Kalman tracking, 3-second forecasts and time-to-collision risk, streamed to a React + Three.js console. Car AP@0.5 of 0.34 vs 0.01 for a clustering baseline on KITTI.</p>
+                                        <p class="card-tech">Python · C++ · ONNX Runtime · TensorRT · FastAPI · React · Three.js</p>
+                                    </div>
+                                    <ul class="menu-content"><li><a href="https://nexus.pavankteja.com" target="_blank" rel="noopener" class="social-icon" aria-label="LiDAR Nexus live demo"><svg width="30" height="25" viewBox="0 0 30 28"><use href="#i-monitor"/></svg></a></li><li><a href="https://github.com/pavankteja/lidar-nexus" target="_blank" rel="noopener" class="social-icon" aria-label="LiDAR Nexus source code"><svg width="30" height="25" viewBox="0 0 30 28"><use href="#i-github"/></svg></a></li></ul>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="column skill-card card featured">
+                        <div class="wrapper">
+                            <img class="card-bg" src="assets/images/projects/yatharthrag.webp" alt="YatharthRAG answering a banking question with a page citation" loading="lazy" decoding="async" width="800" height="500">
+                            <div class="header"></div>
+                            <div class="data">
+                                <div class="content">
+                                    <div class="title-div">
+                                        <h4 class="title">YatharthRAG</h4>
+                                        <p class="card-desc">RAG assistant over 9 RBI directions and 3 SBI pages that gives page-cited answers or refuses. Hybrid BM25 + dense retrieval, cross-encoder re-ranking (hit@5 0.89 to 0.97), citation checks, PII masking and a prompt-injection filter; 94% faithfulness (LLM-judged) on a 50-question eval.</p>
+                                        <p class="card-tech">Python · FastAPI · React (TypeScript) · Chroma · Docker</p>
+                                    </div>
+                                    <ul class="menu-content"><li><a href="https://yatharthrag.pavankteja.com" target="_blank" rel="noopener" class="social-icon" aria-label="YatharthRAG live demo"><svg width="30" height="25" viewBox="0 0 30 28"><use href="#i-monitor"/></svg></a></li><li><a href="https://github.com/pavankteja/yatharthrag" target="_blank" rel="noopener" class="social-icon" aria-label="YatharthRAG source code"><svg width="30" height="25" viewBox="0 0 30 28"><use href="#i-github"/></svg></a></li></ul>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="column skill-card card featured">
+                        <div class="wrapper">
+                            <img class="card-bg" src="assets/images/projects/kickstart.webp" alt="Kickstart landing page" loading="lazy" decoding="async" width="800" height="500">
+                            <div class="header"></div>
+                            <div class="data">
+                                <div class="content">
+                                    <div class="title-div">
+                                        <h4 class="title">Kickstart</h4>
+                                        <p class="card-desc">Led a team of 5 to build a full-stack app for buying and selling startups. Architected the NodeJS and MongoDB back end with Redis caching and Docker.</p>
+                                        <p class="card-tech">React · NodeJS · MongoDB · Redis · Docker</p>
+                                    </div>
+                                    <ul class="menu-content"><li><a href="https://kickstart-client.vercel.app/" target="_blank" rel="noopener" class="social-icon" aria-label="Kickstart live demo"><svg width="30" height="25" viewBox="0 0 30 28"><use href="#i-monitor"/></svg></a></li><li><a href="https://github.com/pavankteja/Kickstart" target="_blank" rel="noopener" class="social-icon" aria-label="Kickstart source code"><svg width="30" height="25" viewBox="0 0 30 28"><use href="#i-github"/></svg></a></li></ul>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <h3 class="sub-heading">More projects</h3>
+            <div class="project-box">
+                <div class="row page-content projectcards">
+                    
+                    <article class="column skill-card card">
+                        <div class="wrapper">
+                            <img class="card-bg" src="https://static.wixstatic.com/media/3e0e39_afc49c164de547d182b15640f16256c6~mv2.png" alt="" loading="lazy" decoding="async">
+                            <div class="header"></div>
+                            <div class="data">
+                                <div class="content">
+                                    <div class="title-div">
+                                        <h4 class="title">S-Process Funding</h4>
+                                        <p class="card-desc">Adding collaborative decision-making in funding allocations.</p>
+                                        
+                                    </div>
+                                    <ul class="menu-content"><li><a href="https://s-process-funding.vercel.app/" target="_blank" rel="noopener" class="social-icon" aria-label="S-Process Funding live demo"><svg width="30" height="25" viewBox="0 0 30 28"><use href="#i-monitor"/></svg></a></li><li><a href="https://github.com/pavankteja/s_process_funding" target="_blank" rel="noopener" class="social-icon" aria-label="S-Process Funding source code"><svg width="30" height="25" viewBox="0 0 30 28"><use href="#i-github"/></svg></a></li></ul>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="column skill-card card">
+                        <div class="wrapper">
+                            <img class="card-bg" src="assets/images/projects/student-dashboard.webp" alt="" loading="lazy" decoding="async" width="585" height="800">
+                            <div class="header"></div>
+                            <div class="data">
+                                <div class="content">
+                                    <div class="title-div">
+                                        <h4 class="title">Student Dashboard</h4>
+                                        <p class="card-desc">A student friendly site to manage their academics.</p>
+                                        
+                                    </div>
+                                    <ul class="menu-content"><li><a href="https://beneficent-dashboard.onrender.com/" target="_blank" rel="noopener" class="social-icon" aria-label="Student Dashboard live demo"><svg width="30" height="25" viewBox="0 0 30 28"><use href="#i-monitor"/></svg></a></li><li><a href="https://github.com/pavankteja/Student-Dashboard" target="_blank" rel="noopener" class="social-icon" aria-label="Student Dashboard source code"><svg width="30" height="25" viewBox="0 0 30 28"><use href="#i-github"/></svg></a></li></ul>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="column skill-card card">
+                        <div class="wrapper">
+                            <img class="card-bg" src="assets/images/projects/ethereum.webp" alt="" loading="lazy" decoding="async" width="777" height="800">
+                            <div class="header"></div>
+                            <div class="data">
+                                <div class="content">
+                                    <div class="title-div">
+                                        <h4 class="title">Ethereum Marketplace</h4>
+                                        <p class="card-desc">A marketplace powered by blockchain technology.</p>
+                                        
+                                    </div>
+                                    <ul class="menu-content"><li><a href="https://github.com/pavankteja/ethereum-marketplace" target="_blank" rel="noopener" class="social-icon" aria-label="Ethereum Marketplace source code"><svg width="30" height="25" viewBox="0 0 30 28"><use href="#i-github"/></svg></a></li></ul>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="column skill-card card">
+                        <div class="wrapper">
+                            <img class="card-bg" src="assets/images/projects/cube.webp" alt="" loading="lazy" decoding="async" width="450" height="800">
+                            <div class="header"></div>
+                            <div class="data">
+                                <div class="content">
+                                    <div class="title-div">
+                                        <h4 class="title">Pocket Cube Solver</h4>
+                                        <p class="card-desc">API to get all optimal solutions of a given pocket cube position.</p>
+                                        
+                                    </div>
+                                    <ul class="menu-content"><li><a href="https://pocket-cube-solver.vercel.app/" target="_blank" rel="noopener" class="social-icon" aria-label="Pocket Cube Solver live demo"><svg width="30" height="25" viewBox="0 0 30 28"><use href="#i-monitor"/></svg></a></li><li><a href="https://github.com/pavankteja/pocket-cube-solver" target="_blank" rel="noopener" class="social-icon" aria-label="Pocket Cube Solver source code"><svg width="30" height="25" viewBox="0 0 30 28"><use href="#i-github"/></svg></a></li></ul>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="column skill-card card">
+                        <div class="wrapper">
+                            <img class="card-bg" src="assets/images/projects/meme.webp" alt="" loading="lazy" decoding="async" width="664" height="775">
+                            <div class="header"></div>
+                            <div class="data">
+                                <div class="content">
+                                    <div class="title-div">
+                                        <h4 class="title">Meme Share</h4>
+                                        <p class="card-desc">Android app to view and share the latest memes on Reddit.</p>
+                                        
+                                    </div>
+                                    <ul class="menu-content"><li><a href="https://github.com/pavankteja/Meme-Share" target="_blank" rel="noopener" class="social-icon" aria-label="Meme Share source code"><svg width="30" height="25" viewBox="0 0 30 28"><use href="#i-github"/></svg></a></li></ul>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="column skill-card card">
+                        <div class="wrapper">
+                            <img class="card-bg" src="assets/images/projects/dsa.webp" alt="" loading="lazy" decoding="async" width="293" height="293">
+                            <div class="header"></div>
+                            <div class="data">
+                                <div class="content">
+                                    <div class="title-div">
+                                        <h4 class="title">DSA Journey</h4>
+                                        <p class="card-desc">My DSA practice questions, documented every day.</p>
+                                        
+                                    </div>
+                                    <ul class="menu-content"><li><a href="https://github.com/pavankteja/DSA-Journey" target="_blank" rel="noopener" class="social-icon" aria-label="DSA Journey source code"><svg width="30" height="25" viewBox="0 0 30 28"><use href="#i-github"/></svg></a></li></ul>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education -->
+        <section id="education" class="page-section">
+            <div class="container">
+                <div class="row align-items-center section-hero">
+                    <div class="godown col-md-6">
+                        <img class="hero-illustration" src="assets/images/education-hero.svg" alt="" loading="lazy" width="1006" height="830">
+                    </div>
+                    <div class="px-md-5 p-3 col-md-6 d-flex flex-column align-items-center justify-content-center reveal">
+                        <h2 class="main-heading mb-0 education_head">Educational <span class="edu_background">Background</span></h2>
+                        <p class="pre-heading font-weight-bolder text-center">An investment in knowledge pays the best interest. – Benjamin Franklin</p>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline">
+                <div class="timeline-container">
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-img"></div>
+                        <div class="timeline-content">
+                            <img src="assets/images/education-page/iiits.png" width="170" alt="IIIT Sri City logo" loading="lazy">
+                            <div class="timeline-content-text">
+                                <h2>Indian Institute of Information Technology, Sri City</h2>
+                                <h6>B.Tech, Computer Science &amp; Engineering, CGPA 9.00 (Aug 2019 – June 2023)</h6>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-img"></div>
+                        <div class="timeline-content">
+                            <img src="assets/images/education-page/fiitjee.svg" width="170" alt="FIITJEE logo" loading="lazy">
+                            <div class="timeline-content-text">
+                                <h2>FIITJEE Junior College, Saifabad</h2>
+                                <h6>Intermediate, MPC-Stream, T.S.B.I.E, (2017-2019)</h6>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-img"></div>
+                        <div class="timeline-content">
+                            <img src="assets/images/education-page/kkr.webp" width="170" alt="Dr. K.K.R&#x27;s Gowtham Concept School logo" loading="lazy">
+                            <div class="timeline-content-text">
+                                <h2>Dr. K.K.R&#x27;s Gowtham Concept School, ECIL</h2>
+                                <h6>10th Standard, C.B.S.E, (2016-2017)</h6>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer / contact -->
+    <footer id="contact" class="footer">
+        <div class="p-4">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-6 col-md-12 mb-4 mb-md-0 justify-content-center">
+                        <img class="footer-illustration" src="assets/images/smiley.svg" alt="" loading="lazy" width="500" height="500">
+                    </div>
+                    <div class="col-lg-6 col-md-12 mb-4 mb-md-0 form-comtainer">
+                        <div class="form-style-6">
+                            <div class="form-header">
+                                <h6 class="display">Get in Touch</h6>
+                            </div>
+                            <form action="https://formcarry.com/s/9fu5w965DsH" method="POST" accept-charset="UTF-8">
+                                <input type="text" name="field1" placeholder="Your Name" aria-label="Your Name" required>
+                                <input type="email" name="field2" placeholder="Email Address" aria-label="Email Address" required>
+                                <textarea name="field3" placeholder="Type your Message" aria-label="Your Message" required></textarea>
+                                <input type="submit" value="Send">
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="rounded-social-buttons tag">
+    <a class="social-button twitter" href="https://twitter.com/pavankteja" target="_blank" rel="noopener">
+    <!-- SVG code for twitter icon -->
+    <svg class="twitter-icon-footer" version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg"
+        xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 500 500" enable-background="new 0 0 500 500"
+        xml:space="preserve">
+        <!-- bird body -->
+        <path id="body" fill="#5DA8DC" d="M142.9,364.1c-1.6,1-3,1.7-4,2.3c-3,1.5-7.9,3.8-14.9,6.9c-7,3.1-14.7,5.7-23.1,7.9
+                          c-8.4,2.2-15.6,3.8-21.8,4.7c-6.2,0.9-12.2,1.5-18.1,1.8s-11.4,0.3-16.7,0c-5.2-0.3-8.5-0.5-9.6-0.6l-1.8-0.2l-0.4-0.1l-0.4-0.1v0.8
+                          h0.2l0.1,0.1l0.1,0.1l0.1,0.1l0.1,0.1l0.1,0.1H33l0.4,0.2l0.4,0.2l0.1,0.1l0.1,0.1l0.1,0.1l0.1,0.1l3.6,2.2c2.4,1.5,4.5,2.6,6.4,3.6
+                          s6.6,3.3,14.1,7.1c7.6,3.7,16.6,7.4,27.2,11.1s18.6,6.2,24,7.4c5.4,1.3,12.8,2.6,22.2,3.9s14.9,2.1,16.3,2.2
+                          c1.5,0.1,3.3,0.3,5.5,0.4l3.3,0.2v0.2h25.6v-0.2l14-1.3c9.3-0.9,17.6-2.1,25-3.3c7.3-1.3,14.9-3.1,22.8-5.5
+                          c7.9-2.4,15.3-4.9,22.4-7.7c7.1-2.8,13.7-5.7,19.7-9c6.1-3.2,11.3-6,15.6-8.5c4.3-2.5,9.1-5.6,14.2-9.3c5.2-3.7,10-7.5,14.6-11.2
+                          s7.1-5.9,7.7-6.4c0.6-0.6,4-4,10.2-10.2c6.2-6.3,11.3-11.9,15.4-16.8c4-5,8-10.3,12-15.9c3.9-5.6,8.3-12.5,13-20.6
+                          s9.2-17.3,13.5-27.5s8-20.7,11-31.5c3-10.7,5.2-20.4,6.7-28.9s2.4-16.5,3-23.8c0.5-7.3,0.8-13.9,0.9-19.7s2.5-10.8,7.4-14.8
+                          s9.9-8.5,15-13.7c5.1-5.1,7.9-8,8.3-8.7c0.5-0.7,0.9-1.1,1.1-1.2c0.3-0.1,2.1-2.3,5.3-6.7c3.3-4.4,5-6.6,5-6.7l0.1-0.1l0.2-0.4
+                          l0.2-0.4l0.1-0.1l0.1-0.1l0.1-0.1l0.1-0.1l0.1-0.1l0.1-0.1l0.1-0.1l0.1-0.1l0.1-0.1l0.1-0.1l0.2-0.1l0.2-0.1V115l-1,0.3l-0.8,0.1
+                          l-0.4,0.2l-0.4,0.2l-0.4,0.2l-0.4,0.2l-0.6,0.2l-1.2,0.4l-10.6,3.6c-6.7,2.2-13.7,4.1-21,5.7l-11,2.4h-1.9l0.1-0.1l0.1-0.1l0.1-0.1
+                          l0.1-0.1l0.1-0.1l0.1-0.1l0.1-0.1l0.1-0.1l0.4-0.2l0.4-0.2l0.1-0.1l0.1-0.1l0.1-0.1l0.1-0.1l0.4-0.2l0.4-0.2l1.9-1.3
+                          c1.3-0.9,2.4-1.8,3.3-2.8s2.8-2.7,5.6-5.1c2.8-2.4,6-6,9.5-10.7s6.5-9.4,8.8-14s3.6-7.2,3.7-7.9c0.1-0.6,0.3-1.2,0.4-1.6l0.2-0.6
+                          l0.2-0.4l0.2-0.4l0.2-0.6l0.2-0.6l0.1-0.6l0.1-0.6l-0.4,0.1l-0.4,0.1l-0.1,0.1l-0.1,0.1l-0.1,0.1l-0.1,0.1l-0.4,0.2l-0.4,0.2
+                          l-0.4,0.2l-0.4,0.2l-0.1,0.1c-0.1,0.1-0.8,0.4-1.9,1.2c-1.2,0.7-4.7,2.4-10.5,5s-11.6,5-17.5,7.1s-11.4,3.7-16.5,4.9
+                          s-8.8,0.5-11.3-1.9c-2.4-2.4-5.2-4.7-8.3-6.9c-3.1-2.2-6.5-4.3-10.4-6.4c-3.8-2.1-7.7-3.9-11.8-5.5c-4-1.6-8.6-2.9-13.5-3.8
+                          l-7.4-1.5h-20.5v0.1c0,0.1-1.7,0.4-5.1,0.9s-7.6,1.6-12.6,3.3c-5,1.7-10.4,4.2-16.3,7.4c-5.9,3.3-11.1,7-15.7,11.2
+                          s-8.3,8.3-11.2,12.2c-2.9,3.9-5.2,7.4-7,10.5C221.5,163.3,231.3,307,142.9,364.1z" />
+
+        <!-- wing1 -->
+        <path id="wing1" fill="#5DA8DC" d="M233.2,181.5c-5-0.5-12.4-1.7-22.2-3.6c-9.8-1.8-16.8-3.3-20.8-4.5s-11.1-3.7-21.2-7.4
+                          c-10.1-3.8-19.5-8-28.3-12.8c-8.8-4.7-16.8-9.5-24-14.4s-13.1-9.1-17.5-12.8c-4.5-3.7-7.1-6-7.9-7s-1.5-1.6-1.9-1.8
+                          c-0.5-0.2-3.2-2.7-8-7.6s-9.1-9.2-12.6-13.2l-5.3-5.9l-0.1-0.1l-0.1-0.1L63.1,90l-0.2-0.4l-0.1-0.1l-0.1-0.1l-0.1-0.1l-0.1-0.1
+                          l-0.1-0.1L62.3,89l-0.1-0.1l0,0.1l-0.1,0.1L62,89.2l0,0.1l-0.1,0.1L61.7,90l-0.2,0.6L57.9,98c-2.2,5-3.9,9.7-5.1,14.1
+                          c-1.2,4.5-1.9,8.5-2.4,12c-0.4,3.5-0.5,7.8-0.4,12.8s0.7,10,1.8,15.1c1,5.1,2.6,10.2,4.6,15.2c2.1,5.1,4,9.2,5.8,12.5
+                          c1.8,3.2,3.9,6.4,6.3,9.2c2.4,2.9,4.7,5.6,7.1,8.3s4.6,4.7,6.7,6.4c2.2,1.6,3.3,2.5,3.4,2.5l0.1,0.1l0.4,0.2l0.4,0.2l0.1,0.1
+                          l0.1,0.1l0.1,0.1L87,207l0.4,0.2l0.4,0.2l0.1,0.1l0.1,0.1l0.1,0.1l0.1,0.1l0.1,0.1l0.1,0.1l0.1,0.1l0.1,0.1H85l-1.8-0.2
+                          c-1.2-0.1-4.8-0.9-10.8-2.2s-11.1-2.9-15.1-4.7l-6.1-2.8l-0.4-0.2l-0.4-0.2l-0.4-0.2l-0.4-0.2l-0.4-0.1l-0.4-0.1l0.7,8.3
+                          c0.4,5.5,1.4,11,2.8,16.3c1.5,5.4,3.6,11,6.5,16.9s6.2,11.1,9.8,15.5c3.7,4.5,7,8.1,10.1,11c3.1,2.8,6.3,5.4,9.8,7.8
+                          c3.4,2.4,8,4.8,13.8,7.3s9.3,3.9,10.6,4.3c1.3,0.4,2.2,0.6,2.8,0.8l0.8,0.2l0.8,0.2l0.8,0.2l0.8,0.2l0.8,0.2l-0.1,0.1l-0.1,0.1
+                          l-0.1,0.1l-0.1,0.1l-1,0.2l-1,0.2l-0.8,0.2c-0.5,0.1-1.9,0.4-4.3,0.8s-6.6,0.6-12.8,0.8c-6.2,0.1-10.7,0-13.5-0.4l-4.3-0.6L81,288
+                          l-0.6-0.1l0.1,0.4l0.1,0.4l0.2,0.6l0.2,0.6l3.2,7.2c2.2,4.8,4.4,9,6.7,12.7c2.3,3.7,5.1,7.2,8.3,10.7c3.2,3.5,5.8,6.2,7.9,8
+                          c2.1,1.9,5.3,4.3,9.9,7.2c4.6,2.9,9.3,5.4,14.1,7.4c4.9,2.1,9.4,3.7,13.5,4.7c4.2,1,7.3,1.6,9.2,1.8c1.9,0.1,4,0.3,6.1,0.4l3.1,0.2
+                          c117.9-117.9,82.9-167.7,82.9-167.7l-2.8-0.1C241.6,182.3,238.2,181.9,233.2,181.5z" />
+        <!-- wing2 -->
+        <path id="wing2" fill="#5DA8DC" d="M233.2,181.5c-5-0.5-12.4-1.7-22.2-3.6c-9.8-1.8-16.8-3.3-20.8-4.5s-11.1-3.7-21.2-7.4
+                          c-10.1-3.8-19.5-8-28.3-12.8c-8.8-4.7-16.8-9.5-24-14.4s-13.1-9.1-17.5-12.8c-4.5-3.7-7.1-6-7.9-7s-1.5-1.6-1.9-1.8
+                          c-0.5-0.2-3.2-2.7-8-7.6s-9.1-9.2-12.6-13.2l-5.3-5.9l-0.1-0.1l-0.1-0.1L63.1,90l-0.2-0.4l-0.1-0.1l-0.1-0.1l-0.1-0.1l-0.1-0.1
+                          l-0.1-0.1L62.3,89l-0.1-0.1l0,0.1l-0.1,0.1L62,89.2l0,0.1l-0.1,0.1L61.7,90l-0.2,0.6L57.9,98c-2.2,5-3.9,9.7-5.1,14.1
+                          c-1.2,4.5-1.9,8.5-2.4,12c-0.4,3.5-0.5,7.8-0.4,12.8s0.7,10,1.8,15.1c1,5.1,2.6,10.2,4.6,15.2c2.1,5.1,4,9.2,5.8,12.5
+                          c1.8,3.2,3.9,6.4,6.3,9.2c2.4,2.9,4.7,5.6,7.1,8.3s4.6,4.7,6.7,6.4c2.2,1.6,3.3,2.5,3.4,2.5l0.1,0.1l0.4,0.2l0.4,0.2l0.1,0.1
+                          l0.1,0.1l0.1,0.1L87,207l0.4,0.2l0.4,0.2l0.1,0.1l0.1,0.1l0.1,0.1l0.1,0.1l0.1,0.1l0.1,0.1l0.1,0.1l0.1,0.1H85l-1.8-0.2
+                          c-1.2-0.1-4.8-0.9-10.8-2.2s-11.1-2.9-15.1-4.7l-6.1-2.8l-0.4-0.2l-0.4-0.2l-0.4-0.2l-0.4-0.2l-0.4-0.1l-0.4-0.1l0.7,8.3
+                          c0.4,5.5,1.4,11,2.8,16.3c1.5,5.4,3.6,11,6.5,16.9s6.2,11.1,9.8,15.5c3.7,4.5,7,8.1,10.1,11c3.1,2.8,6.3,5.4,9.8,7.8
+                          c3.4,2.4,8,4.8,13.8,7.3s9.3,3.9,10.6,4.3c1.3,0.4,2.2,0.6,2.8,0.8l0.8,0.2l0.8,0.2l0.8,0.2l0.8,0.2l0.8,0.2l-0.1,0.1l-0.1,0.1
+                          l-0.1,0.1l-0.1,0.1l-1,0.2l-1,0.2l-0.8,0.2c-0.5,0.1-1.9,0.4-4.3,0.8s-6.6,0.6-12.8,0.8c-6.2,0.1-10.7,0-13.5-0.4l-4.3-0.6L81,288
+                          l-0.6-0.1l0.1,0.4l0.1,0.4l0.2,0.6l0.2,0.6l3.2,7.2c2.2,4.8,4.4,9,6.7,12.7c2.3,3.7,5.1,7.2,8.3,10.7c3.2,3.5,5.8,6.2,7.9,8
+                          c2.1,1.9,5.3,4.3,9.9,7.2c4.6,2.9,9.3,5.4,14.1,7.4c4.9,2.1,9.4,3.7,13.5,4.7c4.2,1,7.3,1.6,9.2,1.8c1.9,0.1,4,0.3,6.1,0.4l3.1,0.2
+                          c117.9-117.9,82.9-167.7,82.9-167.7l-2.8-0.1C241.6,182.3,238.2,181.9,233.2,181.5z" />
+    </svg>
+    </a>
+
+    <a class="social-button linkedin" href="https://www.linkedin.com/in/pavankteja/" target="_blank" rel="noopener">
+    <!-- svg code for linkedin icon -->
+      <svg class="linkedin-icon-footer" xmlns="http://www.w3.org/2000/svg" width="35" viewBox="0 0 24 24" fill="#0077B5"
+        stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="feather feather-linkedin">
+        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+        <rect x="2" y="9" width="4" height="12"></rect>
+        <circle cx="4" cy="4" r="2"></circle>
+      </svg>
+    </a>
+
+
+
+    <a class="social-button github" href="https://github.com/pavankteja" target="_blank" rel="noopener">
+    <!-- SVG code for Github icon -->
+    <svg class="github-icon-footer" width="45px" height="45px" viewBox="0 0 300 300">
+        <!-- body -->
+        <path id="body" d="M112.5,234.4v43.1c24.5,7.5,50.5,7.5,75,0V225c-0.4-11.1-4.9-21.6-12.7-29.6c30-3.4,59.5-23.5,59.5-64.1
+                                    c0.9-13.9-3.3-27.7-11.8-38.7c4.1-11.6,3.7-24.4-1.3-35.7c0,0-11.2-3.7-37.5,13.8c-22.1-6.1-45.3-6.1-67.4,0
+                                    C90.6,53.3,78.9,56.8,78.9,56.8c-5,11.3-5.4,24.1-1.3,35.7c-8.5,11.1-12.7,24.8-11.9,38.7c0.2,33.8,26.4,61.8,60.2,64.1
+                                    c-5,4.7-8.1,11.1-8.6,18" />
+        <!-- arm                             -->
+        <path id="arm" d="M125.2,213.4c-13.9,7.8-31.5,2.8-39.3-11.2c-4.3-7.7-12-12.8-20.7-13.8c-11.2,0-4.6,6.4,0,9.4
+                                    c6,5.1,10.8,11.5,13.8,18.8c2.9,7.4,7.7,24.1,41.5,17.8" />
+    </svg>
+    </a>
+
+
+    
     </div>
+        </div>
+    </footer>
 
-    <br><br><br>
-    <!-- Dynamic footer section -->
-    <script src="https://code.jquery.com/jquery-3.5.1.min.js" integrity="sha256-9/aliU8dGd2tb6OSsuzixeV4y/faTqgFtohetphbbj0=" crossorigin="anonymous"></script>
+    <button id="btnScrollToTop" type="button" aria-label="Back to top">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"></polyline></svg>
+    </button>
 
-    <!--JavaScript at end of body for optimized loading-->
-    <!-- <script>localStorage.setItem("lightMode", 'light')</script> -->
-    <script src="assets/js/app.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
-    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>
-    <script src='https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js'></script>
-    <script src="assets/js/particle.js"></script>
-    <script>
-        window.history.replaceState('', '', '/');
-    </script>
+    <!-- Icons shared by the project cards -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <symbol id="i-monitor" viewBox="0 0 30 28"><g fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></g></symbol>
+        <symbol id="i-github" viewBox="0 0 30 28"><path fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></symbol>
+    </svg>
 </body>
 
 </html>
