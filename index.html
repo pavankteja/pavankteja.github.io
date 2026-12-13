@@ -48,7 +48,6 @@
                 <li class="nav-item">
                     <input id="toggle_mode_btn" type="checkbox" class="dark_toggler" aria-label="Toggle dark mode">
                 </li>
-                <li class="bike"><img src="assets/images/bike.svg" alt="" width="300" height="185"></li>
             </ul>
         </div>
     </nav>
@@ -260,161 +259,94 @@
             </div>
 
             <h3 class="sub-heading">Featured projects</h3>
-            <div class="project-box">
-                <div class="row page-content projectcards">
-                    
-                    <article class="column skill-card card featured">
-                        <div class="wrapper">
-                            <img class="card-bg" src="assets/images/projects/lidar-nexus.webp" alt="LiDAR Nexus console showing tracked objects and their collision risk" loading="lazy" decoding="async" width="800" height="450">
-                            <div class="header"></div>
-                            <div class="data">
-                                <div class="content">
-                                    <div class="title-div">
-                                        <h4 class="title">LiDAR Nexus</h4>
-                                        <p class="card-desc">Real-time 3D LiDAR perception: PointPillars on ONNX Runtime and TensorRT FP16, C++ RANSAC ground removal (~5x faster), 3D Kalman tracking, 3-second forecasts and time-to-collision risk, streamed to a React + Three.js console. Car AP@0.5 of 0.34 vs 0.01 for a clustering baseline on KITTI.</p>
-                                        <p class="card-tech">Python · C++ · ONNX Runtime · TensorRT · FastAPI · React · Three.js</p>
-                                    </div>
-                                    <ul class="menu-content"><li><a href="https://nexus.pavankteja.com" target="_blank" rel="noopener" class="social-icon" aria-label="LiDAR Nexus live demo"><svg width="30" height="25" viewBox="0 0 30 28"><use href="#i-monitor"/></svg></a></li><li><a href="https://github.com/pavankteja/lidar-nexus" target="_blank" rel="noopener" class="social-icon" aria-label="LiDAR Nexus source code"><svg width="30" height="25" viewBox="0 0 30 28"><use href="#i-github"/></svg></a></li></ul>
-                                </div>
-                            </div>
+            <div class="proj-grid">
+                
+                    <article class="proj featured">
+                        <div class="proj-img"><img src="assets/images/projects/lidar-nexus.webp" alt="LiDAR Nexus console showing tracked objects and their collision risk" loading="lazy" decoding="async" width="800" height="450"></div>
+                        <div class="proj-body">
+                            <h4 class="proj-title">LiDAR Nexus</h4>
+                            <p class="proj-desc">Real-time 3D LiDAR perception: PointPillars on ONNX Runtime and TensorRT FP16, C++ RANSAC ground removal (~5x faster), 3D Kalman tracking, 3-second forecasts and time-to-collision risk, streamed to a React + Three.js console. Car AP@0.5 of 0.34 vs 0.01 for a clustering baseline on KITTI.</p>
+                            <p class="proj-tech">Python · C++ · ONNX Runtime · TensorRT · FastAPI · React · Three.js</p>
+                            <ul class="proj-links"><li><a href="https://nexus.pavankteja.com" target="_blank" rel="noopener" class="proj-link" aria-label="LiDAR Nexus live demo" title="Live demo"><svg width="22" height="21" viewBox="0 0 30 28" aria-hidden="true"><use href="#i-monitor"/></svg><span>Demo</span></a></li><li><a href="https://github.com/pavankteja/lidar-nexus" target="_blank" rel="noopener" class="proj-link" aria-label="LiDAR Nexus source code" title="Source code"><svg width="22" height="21" viewBox="0 0 30 28" aria-hidden="true"><use href="#i-github"/></svg><span>Code</span></a></li></ul>
                         </div>
                     </article>
-                    <article class="column skill-card card featured">
-                        <div class="wrapper">
-                            <img class="card-bg" src="assets/images/projects/yatharthrag.webp" alt="YatharthRAG answering a banking question with a page citation" loading="lazy" decoding="async" width="800" height="500">
-                            <div class="header"></div>
-                            <div class="data">
-                                <div class="content">
-                                    <div class="title-div">
-                                        <h4 class="title">YatharthRAG</h4>
-                                        <p class="card-desc">RAG assistant over 9 RBI directions and 3 SBI pages that gives page-cited answers or refuses. Hybrid BM25 + dense retrieval, cross-encoder re-ranking (hit@5 0.89 to 0.97), citation checks, PII masking and a prompt-injection filter; 94% faithfulness (LLM-judged) on a 50-question eval.</p>
-                                        <p class="card-tech">Python · FastAPI · React (TypeScript) · Chroma · Docker</p>
-                                    </div>
-                                    <ul class="menu-content"><li><a href="https://yatharthrag.pavankteja.com" target="_blank" rel="noopener" class="social-icon" aria-label="YatharthRAG live demo"><svg width="30" height="25" viewBox="0 0 30 28"><use href="#i-monitor"/></svg></a></li><li><a href="https://github.com/pavankteja/yatharthrag" target="_blank" rel="noopener" class="social-icon" aria-label="YatharthRAG source code"><svg width="30" height="25" viewBox="0 0 30 28"><use href="#i-github"/></svg></a></li></ul>
-                                </div>
-                            </div>
+                    <article class="proj featured">
+                        <div class="proj-img"><img src="assets/images/projects/yatharthrag.webp" alt="YatharthRAG answering a banking question with a page citation" loading="lazy" decoding="async" width="800" height="500"></div>
+                        <div class="proj-body">
+                            <h4 class="proj-title">YatharthRAG</h4>
+                            <p class="proj-desc">RAG assistant over 9 RBI directions and 3 SBI pages that gives page-cited answers or refuses. Hybrid BM25 + dense retrieval, cross-encoder re-ranking (hit@5 0.89 to 0.97), citation checks, PII masking and a prompt-injection filter; 94% faithfulness (LLM-judged) on a 50-question eval.</p>
+                            <p class="proj-tech">Python · FastAPI · React (TypeScript) · Chroma · Docker</p>
+                            <ul class="proj-links"><li><a href="https://yatharthrag.pavankteja.com" target="_blank" rel="noopener" class="proj-link" aria-label="YatharthRAG live demo" title="Live demo"><svg width="22" height="21" viewBox="0 0 30 28" aria-hidden="true"><use href="#i-monitor"/></svg><span>Demo</span></a></li><li><a href="https://github.com/pavankteja/yatharthrag" target="_blank" rel="noopener" class="proj-link" aria-label="YatharthRAG source code" title="Source code"><svg width="22" height="21" viewBox="0 0 30 28" aria-hidden="true"><use href="#i-github"/></svg><span>Code</span></a></li></ul>
                         </div>
                     </article>
-                    <article class="column skill-card card featured">
-                        <div class="wrapper">
-                            <img class="card-bg" src="assets/images/projects/kickstart.webp" alt="Kickstart landing page" loading="lazy" decoding="async" width="800" height="500">
-                            <div class="header"></div>
-                            <div class="data">
-                                <div class="content">
-                                    <div class="title-div">
-                                        <h4 class="title">Kickstart</h4>
-                                        <p class="card-desc">Led a team of 5 to build a full-stack app for buying and selling startups. Architected the NodeJS and MongoDB back end with Redis caching and Docker.</p>
-                                        <p class="card-tech">React · NodeJS · MongoDB · Redis · Docker</p>
-                                    </div>
-                                    <ul class="menu-content"><li><a href="https://kickstart-client.vercel.app/" target="_blank" rel="noopener" class="social-icon" aria-label="Kickstart live demo"><svg width="30" height="25" viewBox="0 0 30 28"><use href="#i-monitor"/></svg></a></li><li><a href="https://github.com/pavankteja/Kickstart" target="_blank" rel="noopener" class="social-icon" aria-label="Kickstart source code"><svg width="30" height="25" viewBox="0 0 30 28"><use href="#i-github"/></svg></a></li></ul>
-                                </div>
-                            </div>
+                    <article class="proj featured">
+                        <div class="proj-img"><img src="assets/images/projects/kickstart.webp" alt="Kickstart landing page" loading="lazy" decoding="async" width="800" height="500"></div>
+                        <div class="proj-body">
+                            <h4 class="proj-title">Kickstart</h4>
+                            <p class="proj-desc">Led a team of 5 to build a full-stack app for buying and selling startups. Architected the NodeJS and MongoDB back end with Redis caching and Docker.</p>
+                            <p class="proj-tech">React · NodeJS · MongoDB · Redis · Docker</p>
+                            <ul class="proj-links"><li><a href="https://kickstart-client.vercel.app/" target="_blank" rel="noopener" class="proj-link" aria-label="Kickstart live demo" title="Live demo"><svg width="22" height="21" viewBox="0 0 30 28" aria-hidden="true"><use href="#i-monitor"/></svg><span>Demo</span></a></li><li><a href="https://github.com/pavankteja/Kickstart" target="_blank" rel="noopener" class="proj-link" aria-label="Kickstart source code" title="Source code"><svg width="22" height="21" viewBox="0 0 30 28" aria-hidden="true"><use href="#i-github"/></svg><span>Code</span></a></li></ul>
                         </div>
                     </article>
-                </div>
             </div>
 
             <h3 class="sub-heading">More projects</h3>
-            <div class="project-box">
-                <div class="row page-content projectcards">
-                    
-                    <article class="column skill-card card">
-                        <div class="wrapper">
-                            <img class="card-bg" src="https://static.wixstatic.com/media/3e0e39_afc49c164de547d182b15640f16256c6~mv2.png" alt="" loading="lazy" decoding="async">
-                            <div class="header"></div>
-                            <div class="data">
-                                <div class="content">
-                                    <div class="title-div">
-                                        <h4 class="title">S-Process Funding</h4>
-                                        <p class="card-desc">Adding collaborative decision-making in funding allocations.</p>
-                                        
-                                    </div>
-                                    <ul class="menu-content"><li><a href="https://s-process-funding.vercel.app/" target="_blank" rel="noopener" class="social-icon" aria-label="S-Process Funding live demo"><svg width="30" height="25" viewBox="0 0 30 28"><use href="#i-monitor"/></svg></a></li><li><a href="https://github.com/pavankteja/s_process_funding" target="_blank" rel="noopener" class="social-icon" aria-label="S-Process Funding source code"><svg width="30" height="25" viewBox="0 0 30 28"><use href="#i-github"/></svg></a></li></ul>
-                                </div>
-                            </div>
+            <div class="proj-grid">
+                
+                    <article class="proj">
+                        <div class="proj-img"><img src="https://static.wixstatic.com/media/3e0e39_afc49c164de547d182b15640f16256c6~mv2.png" alt="" loading="lazy" decoding="async"></div>
+                        <div class="proj-body">
+                            <h4 class="proj-title">S-Process Funding</h4>
+                            <p class="proj-desc">Adding collaborative decision-making in funding allocations.</p>
+                            
+                            <ul class="proj-links"><li><a href="https://s-process-funding.vercel.app/" target="_blank" rel="noopener" class="proj-link" aria-label="S-Process Funding live demo" title="Live demo"><svg width="22" height="21" viewBox="0 0 30 28" aria-hidden="true"><use href="#i-monitor"/></svg><span>Demo</span></a></li><li><a href="https://github.com/pavankteja/s_process_funding" target="_blank" rel="noopener" class="proj-link" aria-label="S-Process Funding source code" title="Source code"><svg width="22" height="21" viewBox="0 0 30 28" aria-hidden="true"><use href="#i-github"/></svg><span>Code</span></a></li></ul>
                         </div>
                     </article>
-                    <article class="column skill-card card">
-                        <div class="wrapper">
-                            <img class="card-bg" src="assets/images/projects/student-dashboard.webp" alt="" loading="lazy" decoding="async" width="585" height="800">
-                            <div class="header"></div>
-                            <div class="data">
-                                <div class="content">
-                                    <div class="title-div">
-                                        <h4 class="title">Student Dashboard</h4>
-                                        <p class="card-desc">A student friendly site to manage their academics.</p>
-                                        
-                                    </div>
-                                    <ul class="menu-content"><li><a href="https://beneficent-dashboard.onrender.com/" target="_blank" rel="noopener" class="social-icon" aria-label="Student Dashboard live demo"><svg width="30" height="25" viewBox="0 0 30 28"><use href="#i-monitor"/></svg></a></li><li><a href="https://github.com/pavankteja/Student-Dashboard" target="_blank" rel="noopener" class="social-icon" aria-label="Student Dashboard source code"><svg width="30" height="25" viewBox="0 0 30 28"><use href="#i-github"/></svg></a></li></ul>
-                                </div>
-                            </div>
+                    <article class="proj">
+                        <div class="proj-img"><img src="assets/images/projects/student-dashboard.webp" alt="" loading="lazy" decoding="async" width="585" height="800"></div>
+                        <div class="proj-body">
+                            <h4 class="proj-title">Student Dashboard</h4>
+                            <p class="proj-desc">A student friendly site to manage their academics.</p>
+                            
+                            <ul class="proj-links"><li><a href="https://beneficent-dashboard.onrender.com/" target="_blank" rel="noopener" class="proj-link" aria-label="Student Dashboard live demo" title="Live demo"><svg width="22" height="21" viewBox="0 0 30 28" aria-hidden="true"><use href="#i-monitor"/></svg><span>Demo</span></a></li><li><a href="https://github.com/pavankteja/Student-Dashboard" target="_blank" rel="noopener" class="proj-link" aria-label="Student Dashboard source code" title="Source code"><svg width="22" height="21" viewBox="0 0 30 28" aria-hidden="true"><use href="#i-github"/></svg><span>Code</span></a></li></ul>
                         </div>
                     </article>
-                    <article class="column skill-card card">
-                        <div class="wrapper">
-                            <img class="card-bg" src="assets/images/projects/ethereum.webp" alt="" loading="lazy" decoding="async" width="777" height="800">
-                            <div class="header"></div>
-                            <div class="data">
-                                <div class="content">
-                                    <div class="title-div">
-                                        <h4 class="title">Ethereum Marketplace</h4>
-                                        <p class="card-desc">A marketplace powered by blockchain technology.</p>
-                                        
-                                    </div>
-                                    <ul class="menu-content"><li><a href="https://github.com/pavankteja/ethereum-marketplace" target="_blank" rel="noopener" class="social-icon" aria-label="Ethereum Marketplace source code"><svg width="30" height="25" viewBox="0 0 30 28"><use href="#i-github"/></svg></a></li></ul>
-                                </div>
-                            </div>
+                    <article class="proj">
+                        <div class="proj-img"><img src="assets/images/projects/ethereum.webp" alt="" loading="lazy" decoding="async" width="777" height="800"></div>
+                        <div class="proj-body">
+                            <h4 class="proj-title">Ethereum Marketplace</h4>
+                            <p class="proj-desc">A marketplace powered by blockchain technology.</p>
+                            
+                            <ul class="proj-links"><li><a href="https://github.com/pavankteja/ethereum-marketplace" target="_blank" rel="noopener" class="proj-link" aria-label="Ethereum Marketplace source code" title="Source code"><svg width="22" height="21" viewBox="0 0 30 28" aria-hidden="true"><use href="#i-github"/></svg><span>Code</span></a></li></ul>
                         </div>
                     </article>
-                    <article class="column skill-card card">
-                        <div class="wrapper">
-                            <img class="card-bg" src="assets/images/projects/cube.webp" alt="" loading="lazy" decoding="async" width="450" height="800">
-                            <div class="header"></div>
-                            <div class="data">
-                                <div class="content">
-                                    <div class="title-div">
-                                        <h4 class="title">Pocket Cube Solver</h4>
-                                        <p class="card-desc">API to get all optimal solutions of a given pocket cube position.</p>
-                                        
-                                    </div>
-                                    <ul class="menu-content"><li><a href="https://pocket-cube-solver.vercel.app/" target="_blank" rel="noopener" class="social-icon" aria-label="Pocket Cube Solver live demo"><svg width="30" height="25" viewBox="0 0 30 28"><use href="#i-monitor"/></svg></a></li><li><a href="https://github.com/pavankteja/pocket-cube-solver" target="_blank" rel="noopener" class="social-icon" aria-label="Pocket Cube Solver source code"><svg width="30" height="25" viewBox="0 0 30 28"><use href="#i-github"/></svg></a></li></ul>
-                                </div>
-                            </div>
+                    <article class="proj">
+                        <div class="proj-img"><img src="assets/images/projects/cube.webp" alt="" loading="lazy" decoding="async" width="450" height="800"></div>
+                        <div class="proj-body">
+                            <h4 class="proj-title">Pocket Cube Solver</h4>
+                            <p class="proj-desc">API to get all optimal solutions of a given pocket cube position.</p>
+                            
+                            <ul class="proj-links"><li><a href="https://pocket-cube-solver.vercel.app/" target="_blank" rel="noopener" class="proj-link" aria-label="Pocket Cube Solver live demo" title="Live demo"><svg width="22" height="21" viewBox="0 0 30 28" aria-hidden="true"><use href="#i-monitor"/></svg><span>Demo</span></a></li><li><a href="https://github.com/pavankteja/pocket-cube-solver" target="_blank" rel="noopener" class="proj-link" aria-label="Pocket Cube Solver source code" title="Source code"><svg width="22" height="21" viewBox="0 0 30 28" aria-hidden="true"><use href="#i-github"/></svg><span>Code</span></a></li></ul>
                         </div>
                     </article>
-                    <article class="column skill-card card">
-                        <div class="wrapper">
-                            <img class="card-bg" src="assets/images/projects/meme.webp" alt="" loading="lazy" decoding="async" width="664" height="775">
-                            <div class="header"></div>
-                            <div class="data">
-                                <div class="content">
-                                    <div class="title-div">
-                                        <h4 class="title">Meme Share</h4>
-                                        <p class="card-desc">Android app to view and share the latest memes on Reddit.</p>
-                                        
-                                    </div>
-                                    <ul class="menu-content"><li><a href="https://github.com/pavankteja/Meme-Share" target="_blank" rel="noopener" class="social-icon" aria-label="Meme Share source code"><svg width="30" height="25" viewBox="0 0 30 28"><use href="#i-github"/></svg></a></li></ul>
-                                </div>
-                            </div>
+                    <article class="proj">
+                        <div class="proj-img"><img src="assets/images/projects/meme.webp" alt="" loading="lazy" decoding="async" width="664" height="775"></div>
+                        <div class="proj-body">
+                            <h4 class="proj-title">Meme Share</h4>
+                            <p class="proj-desc">Android app to view and share the latest memes on Reddit.</p>
+                            
+                            <ul class="proj-links"><li><a href="https://github.com/pavankteja/Meme-Share" target="_blank" rel="noopener" class="proj-link" aria-label="Meme Share source code" title="Source code"><svg width="22" height="21" viewBox="0 0 30 28" aria-hidden="true"><use href="#i-github"/></svg><span>Code</span></a></li></ul>
                         </div>
                     </article>
-                    <article class="column skill-card card">
-                        <div class="wrapper">
-                            <img class="card-bg" src="assets/images/projects/dsa.webp" alt="" loading="lazy" decoding="async" width="293" height="293">
-                            <div class="header"></div>
-                            <div class="data">
-                                <div class="content">
-                                    <div class="title-div">
-                                        <h4 class="title">DSA Journey</h4>
-                                        <p class="card-desc">My DSA practice questions, documented every day.</p>
-                                        
-                                    </div>
-                                    <ul class="menu-content"><li><a href="https://github.com/pavankteja/DSA-Journey" target="_blank" rel="noopener" class="social-icon" aria-label="DSA Journey source code"><svg width="30" height="25" viewBox="0 0 30 28"><use href="#i-github"/></svg></a></li></ul>
-                                </div>
-                            </div>
+                    <article class="proj">
+                        <div class="proj-img"><img src="assets/images/projects/dsa.webp" alt="" loading="lazy" decoding="async" width="293" height="293"></div>
+                        <div class="proj-body">
+                            <h4 class="proj-title">DSA Journey</h4>
+                            <p class="proj-desc">My DSA practice questions, documented every day.</p>
+                            
+                            <ul class="proj-links"><li><a href="https://github.com/pavankteja/DSA-Journey" target="_blank" rel="noopener" class="proj-link" aria-label="DSA Journey source code" title="Source code"><svg width="22" height="21" viewBox="0 0 30 28" aria-hidden="true"><use href="#i-github"/></svg><span>Code</span></a></li></ul>
                         </div>
                     </article>
-                </div>
             </div>
         </section>
 

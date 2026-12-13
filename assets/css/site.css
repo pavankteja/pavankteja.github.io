@@ -6,9 +6,11 @@
 }
 
 
-/*CSS variable declaration for light/dark mode*/
+/*CSS variable declaration for light/dark mode.
+  These old blocks are keyed to an attribute the site never sets, so pages that embed the site
+  (which may set data-theme on <html>) can't flip the text colours. The site's own theme is [light-mode].*/
 
-html[data-theme="light"] {
+html[data-old-theme="light"] {
     --bg-mybtn: red;
     --bg-nav: black;
     --bg-nav-img: black;
@@ -36,7 +38,7 @@ html[data-theme="light"] {
     --shadow-col: rgba(0, 0, 0, 0.3);
 }
 
-html[data-theme="dark"] {
+html[data-old-theme="dark"] {
     --bg-mybtn: rgb(230, 109, 129);
     --bg-nav: #6617cb;
     --bg-nav-img: linear-gradient(315deg, #6617cb 0%, #882463 74%);
@@ -313,61 +315,6 @@ html[light-mode="dark"] {
      /* box-shadow:   2px 5px 5px 0px rgb(130 216 251), 
      inset -2px -5px 5px 0px rgb(130 216 251); */
      background: #1f1d1d;
-}
-/*
--------------------------------------
-    SIDEBAR SVG ANIMATION
---------------------------------------
-*/
-
-.bike {
-    margin-top: 30px;
-    display: block;
-}
-
-#right-wheel,
-#left-wheel {
-    animation: wheel 3s linear infinite;
-    transform-origin: center;
-    transform-box: fill-box;
-}
-
-#man-bike {
-    animation: bikes 1s ease-in-out infinite alternate;
-    transform-origin: bottom;
-}
-
-#hat {
-    animation: hat 1s ease-in-out infinite alternate;
-    transform-origin: center;
-    transform-box: fill-box;
-}
-
-@keyframes wheel {
-    from {
-        transform: rotateZ(0deg);
-    }
-    to {
-        transform: rotateZ(360deg);
-    }
-}
-
-@keyframes bikes {
-    from {
-        transform: rotateX(0deg);
-    }
-    to {
-        transform: rotateX(12deg);
-    }
-}
-
-@keyframes hat {
-    from {
-        transform: translateY(0%) rotateZ(0deg);
-    }
-    to {
-        transform: translateY(10%) rotateZ(20deg);
-    }
 }
 
 
@@ -984,7 +931,7 @@ form {
 /* ===== from home.css ===== */
 /*Declaration of CSS variables for light/dark theme*/
 
-html[data-theme="light"] {
+html[data-old-theme="light"] {
   --col-icon: black;
   --col-bd-radius:rgb(2, 2, 2);
   --col-box-shadow:#000000 2px 2px 4px, 
@@ -1007,7 +954,7 @@ html[data-theme="light"] {
 
 }
 
-html[data-theme="dark"] {
+html[data-old-theme="dark"] {
   --col-icon:white;
   --col-bd-radius:black;
   --col-bd-icon:transparent;
@@ -1659,7 +1606,7 @@ body{
 }
 
 /* ===== from project.css ===== */
-html[data-theme='light'] {
+html[data-old-theme="light"] {
     --bg-col: #fafafa;
     --shadow1: rgba(0, 0, 0, 0.3);
     --shadow2: rgba(0, 0, 0, 0.2);
@@ -1670,7 +1617,7 @@ html[data-theme='light'] {
     --neu-icon: #c3c3c3;
 }
 
-html[data-theme='dark'] {
+html[data-old-theme="dark"] {
     --bg-col: #272727;
     --shadow1: rgba(128, 122, 122, 0.233);
     --shadow2: rgba(231, 216, 216, 0.007);
@@ -3068,9 +3015,7 @@ section[id] { scroll-margin-top: 90px; }
 
 #home { position: relative; height: 100vh; min-height: 560px; width: 100%; }
 #home .text { margin-top: 140px; text-align: center; z-index: 1; }
-.typed-line { white-space: nowrap; overflow: hidden; }
 
-.bike img { display: block; width: 300px; max-width: 100%; height: auto; }
 .hamburger_wrapper { background: transparent; cursor: pointer; }
 
 /* Mask buttons are links now (they scroll instead of loading a new page) */
@@ -3105,8 +3050,6 @@ section[id] { scroll-margin-top: 90px; }
 .more-about h2 { font-size: 2.5rem; }
 
 .page-section { padding: 90px 0 30px; }
-.section-hero { min-height: 60vh; padding-top: 1rem; }
-.hero-illustration { width: 100%; height: auto; max-height: 70vh; }
 .footer-illustration { width: 100%; height: auto; max-width: 500px; }
 .sub-heading {
   text-align: center;
@@ -3141,28 +3084,6 @@ html[light-mode="dark"] .exp-org { color: #BB86FC; }
 .exp-card ul { padding-left: 1.2rem; margin: 0; }
 .exp-card li { margin-bottom: .35rem; line-height: 1.55; }
 
-/* Project cards: the image is a real <img>, so it loads lazily */
-.card .wrapper { min-height: 21.5rem; }
-.card .wrapper .card-bg {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-.card .title { padding-bottom: 1rem; }
-.card-desc { font-size: .95rem; line-height: 1.45; margin-bottom: .4rem; }
-.card-tech { font-size: .8rem; opacity: .85; margin-bottom: 0; }
-.skill-card.featured .data { transform: translateY(calc(100% - 4.2em)); }
-.skill-card.featured .wrapper:hover .data,
-.skill-card .wrapper:focus-within .data { transform: translateY(0); }
-@media (min-width: 60rem) {
-  .skill-card.featured .data { height: auto; min-height: 76%; }
-}
-@media (max-width: 400px) {
-  .card-desc { font-size: .85rem; }
-}
-
 /* Education timeline */
 .timeline { margin-top: 2rem; }
 
@@ -3180,10 +3101,107 @@ html[light-mode="dark"] .exp-org { color: #BB86FC; }
 @media (max-width: 767px) {
   .section-hero .godown { position: static; padding-top: 0; }
 }
-.skill-card.featured { width: 360px; max-width: 92vw; }
-.skill-card.featured .wrapper { min-height: 25rem; }
 @media (max-width: 767px) {
   .section-hero .godown { padding-left: 15px; }
 }
 /* The old projects page painted <body> light grey, which hid dark mode; let <html> carry the background */
 body { background-color: transparent; }
+
+/*
+==========================================================
+   LAYOUT FIXES (one-page follow-up)
+==========================================================
+*/
+
+/* Navbar: one slim bar (the bike illustration is gone; it made the bar 220px tall and hid section headings) */
+#navbar { padding-top: .35rem; padding-bottom: .35rem; }
+#navbar .navbar-brand { font-size: 34px; line-height: 1.2; }
+@media (max-width: 991.98px) {
+  #navbar .navbar-brand { font-size: 28px; }
+}
+section[id] { scroll-margin-top: 80px; }
+
+/* Typed line: let the changing words wrap instead of being cut off on phones */
+.typed-line { white-space: normal; display: inline-block; max-width: 92vw; }
+@media (max-width: 575.98px) {
+  .typed-line .animated-text { display: block; min-height: 1.3em; }
+}
+
+/* Section intros: a heading and its illustration, not a whole screen of empty space */
+.section-hero { padding-top: 1rem; }
+.hero-illustration { display: block; width: 100%; height: auto; max-height: 380px; margin: 0 auto; }
+@media (max-width: 767px) {
+  .section-hero .godown { display: none; }
+}
+
+/* Project cards: one grid, every card the same size, text always visible (also on touch screens) */
+.proj-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.75rem;
+  max-width: 1140px;
+  margin: 1.5rem auto 2.5rem;
+  padding: 0 1rem;
+}
+@media (max-width: 360px) {
+  .proj-grid { grid-template-columns: 1fr; }
+}
+.proj {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, .12);
+  transition: transform .25s, box-shadow .25s;
+}
+.proj:hover { transform: translateY(-4px); box-shadow: 0 16px 32px rgba(0, 0, 0, .18); }
+.proj-img { aspect-ratio: 16 / 9; background: #111; overflow: hidden; }
+.proj-img img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.proj-body { display: flex; flex-direction: column; flex: 1; padding: 1rem 1.15rem 1.1rem; }
+.proj-title { font-size: 1.2rem; font-weight: 600; margin: 0 0 .45rem; color: inherit; }
+.proj-desc { font-size: .9rem; line-height: 1.5; margin: 0 0 .5rem; }
+.proj-tech { font-size: .78rem; opacity: .75; margin: 0 0 .75rem; }
+.proj-links { list-style: none; display: flex; gap: .5rem; margin: auto 0 0; padding: 0; }
+.proj-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  padding: .3rem .75rem;
+  border-radius: 999px;
+  background: #6a00bb;
+  color: #fff;
+  font-size: .85rem;
+  font-weight: 600;
+}
+.proj-link:hover, .proj-link:focus { background: #4e00bb; color: #fff; text-decoration: none; }
+html[light-mode="dark"] .proj { background: #272727; box-shadow: 0 10px 25px rgba(0, 0, 0, .5); }
+html[light-mode="dark"] .proj-title { color: #fff; }
+
+/* Education timeline: keep it inside the page width */
+.timeline { max-width: 1140px; margin: 2rem auto 0; padding: 0 1rem; }
+
+
+/* Dark mode: the active or just-clicked nav link stayed black on the dark bar */
+.dark-theme .navbar-nav .nav-link.current-link,
+.dark-theme .navbar-nav .nav-link:hover,
+.dark-theme .navbar-nav .nav-link:focus { color: #fff; }
+
+/* Timeline cards are always light purple, so keep their text dark in both themes */
+.timeline-content, .timeline-content h2, .timeline-content h6 { color: #1b1b1b; }
+
+/* Project text keeps strong contrast in both themes, also while hovered, tapped or selected */
+.proj, .proj:hover, .proj:focus-within { color: #212529; }
+.proj-title { color: #111; }
+html[light-mode="dark"] .proj, html[light-mode="dark"] .proj:hover, html[light-mode="dark"] .proj:focus-within { color: #e4e6eb; }
+.proj ::selection { background: #BB86FC; color: #000; }
+.proj { -webkit-tap-highlight-color: transparent; }
+
+/* Phones: no big empty gaps between the project lists and the next section */
+@media (max-width: 767px) {
+  .proj-grid { margin-bottom: 1.5rem; gap: 1.25rem; }
+  .sub-heading { margin-top: 1.25rem; }
+  #projects.page-section { padding-bottom: 0; }
+  #education.page-section { padding-top: 60px; }
+}
+
